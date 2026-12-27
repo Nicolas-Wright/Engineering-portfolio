@@ -61,3 +61,14 @@
 .drawing-link{display:inline-flex;min-height:38px;align-items:center;justify-content:center;padding:7px 12px;border:1px solid #35516a;border-radius:4px;color:var(--accent);font-size:.85rem;font-weight:650;background:#0d1725}
 .drawing-link:hover{background:#203c50;border-color:var(--accent)}
 @media(max-width:640px){.drawing-item{grid-template-columns:auto minmax(0,1fr)}.drawing-actions{grid-column:2;justify-content:flex-start}.file-icon{grid-row:span 2}}
+
+/* About page */
+.about-layout{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:26px;align-items:start}
+.about-layout .panel{margin:0;min-width:0}
+.about-portrait{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:6px;background:var(--panel);max-width:100%;align-self:start}
+.about-portrait img{display:block;width:100%;height:auto}
+.about-bio p{line-height:1.75}
+.about-bio .about-coop{border-top:1px solid var(--line);padding-top:19px;color:var(--text)}
+.about-education p{line-height:1.8}
+@media(max-width:850px){.about-layout{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px}.about-layout .panel{padding:22px}}
+@media(max-width:680px){.about-layout{grid-template-columns:1fr}.about-portrait{max-width:390px;width:100%;justify-self:center}}
