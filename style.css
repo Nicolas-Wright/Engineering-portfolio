@@ -56,3 +56,8 @@
 .drawing-item h3{font-size:1.03rem;letter-spacing:-.025em;margin:0 0 5px}.drawing-item p{font-size:.85rem;margin:0}
 .file-status{font-size:.81rem;color:var(--muted);white-space:nowrap}
 @media(max-width:420px){.drawing-item{grid-template-columns:auto minmax(0,1fr);gap:8px 12px}.file-status{grid-column:2}.file-icon{grid-row:span 2}}
+
+.drawing-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
+.drawing-link{display:inline-flex;min-height:38px;align-items:center;justify-content:center;padding:7px 12px;border:1px solid #35516a;border-radius:4px;color:var(--accent);font-size:.85rem;font-weight:650;background:#0d1725}
+.drawing-link:hover{background:#203c50;border-color:var(--accent)}
+@media(max-width:640px){.drawing-item{grid-template-columns:auto minmax(0,1fr)}.drawing-actions{grid-column:2;justify-content:flex-start}.file-icon{grid-row:span 2}}
