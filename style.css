@@ -25,3 +25,19 @@
 .skill-projects p{font-size:.82rem;margin:0 0 3px;color:var(--muted)}
 .skill-projects a{color:var(--accent);font-size:.94rem;padding:8px 0;line-height:1.4;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:750px){.skill-categories{grid-template-columns:1fr;gap:16px}.skill-category:last-child{grid-column:auto}.skill-category{padding:22px;min-height:unset}.skill-pill{font-size:.92rem;min-height:44px}}
+
+/* Project imagery and technical details */
+.project-image{margin:18px;border:1px solid var(--line);border-radius:4px;background:#fff;min-height:220px;display:grid;place-items:center;overflow:hidden}
+.project-image img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+.project-compact .project-image{height:210px;min-height:180px;margin-bottom:10px}
+.case-image{margin:0 0 32px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#0d1725}
+.case-image img{display:block;width:100%;height:auto;background:white}
+.case-image figcaption{font-size:.9rem;color:var(--muted);padding:12px 16px}
+.requirement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
+.requirement-grid>div{padding:20px;border:1px solid var(--line);border-radius:5px;background:var(--panel)}
+.requirement-grid h3{font-size:1rem;color:#b9c9dc;letter-spacing:0;margin-bottom:12px}
+.requirement-grid strong{color:var(--accent);display:block;line-height:1.2;font-size:clamp(1.5rem,3vw,2rem);margin-bottom:10px}
+.requirement-grid p{margin:0;font-size:.9rem}
+.airframe-dimensions{grid-template-columns:repeat(3,minmax(0,1fr))}
+.source-note{font-size:.88rem}
+@media(max-width:580px){.project-image{margin:13px;min-height:150px}.project-compact .project-image{height:160px;min-height:150px}.requirement-grid>div{padding:14px}.airframe-dimensions{grid-template-columns:1fr 1fr}.airframe-dimensions>div:last-child{grid-column:1/-1}}
